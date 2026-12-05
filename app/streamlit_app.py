@@ -1,4 +1,4 @@
-"""Punto de entrada de Shopper Analytics."""
+"""Punto de entrada de PulsoCompra."""
 from pathlib import Path
 import sys
 
@@ -7,7 +7,7 @@ import streamlit as st
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-st.set_page_config(page_title="Shopper Analytics · Grupo 15", layout="wide")
+st.set_page_config(page_title="PulsoCompra · Grupo 15", layout="wide")
 
 try:
     from app.artifacts import ArtifactError, REPORT_FILES, DashboardData, file_versions, load_data, load_model, model_paths

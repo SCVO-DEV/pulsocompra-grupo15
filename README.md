@@ -1,4 +1,8 @@
-# Shopper Analytics · Grupo 15
+# PulsoCompra · Grupo 15
+
+**Análisis del comportamiento de compra**
+
+Shopper Analytics fue el nombre anterior de PulsoCompra.
 
 Dashboard de Introducción a la Ciencia de Datos, Universidad San Sebastián. Explora el test oficial de 1.972 sesiones y clasifica una sesión completa con el Random Forest congelado del grupo 15. No requiere credenciales para ejecutar localmente.
 
@@ -14,7 +18,7 @@ python -m pip check
 python -m streamlit run app/streamlit_app.py --server.address 127.0.0.1 --server.port 8501
 ```
 
-Abre [Shopper Analytics local](http://127.0.0.1:8501). En **Resumen**, revisa el criterio y la comparación oficial. En **Exploración**, cruza mes y tipo de visitante y restablece la vista cuando lo necesites. En **Clasificar sesión**, completa los 14 campos y envía el formulario. **Metodología** documenta procedencia y límites.
+Abre [PulsoCompra local](http://127.0.0.1:8501). En **Resumen**, revisa el criterio y la comparación oficial. En **Exploración**, cruza mes y tipo de visitante y restablece la vista cuando lo necesites. En **Clasificar sesión**, completa los 14 campos y envía el formulario. **Metodología** documenta procedencia y límites.
 
 ## Paquete de despliegue
 
@@ -35,4 +39,4 @@ La proyección conserva los valores oficiales necesarios para explorar y auditar
 
 ## Streamlit Community Cloud
 
-Entrada: `app/streamlit_app.py`. Seleccionar Python 3.12 en las opciones avanzadas. No hay secretos de aplicación. Dashboard público con acceso anónimo [Shopper Analytics · Grupo 15](https://shopper-analytics-grupo15.streamlit.app/). [Instrucciones de despliegue](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy).
+Entrada: `app/streamlit_app.py`. Seleccionar Python 3.12 en las opciones avanzadas. No hay secretos de aplicación. Dashboard público con acceso anónimo [PulsoCompra · Grupo 15](https://shopper-analytics-grupo15.streamlit.app/). [Instrucciones de despliegue](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy).

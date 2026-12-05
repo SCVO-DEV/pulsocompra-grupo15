@@ -45,8 +45,8 @@ def hero(data: DashboardData):
     <header class="shop-hero">
       <div>
         <p class="affiliation">Grupo 15 · Introducción a la Ciencia de Datos · Universidad San Sebastián</p>
-        <h1>Shopper Analytics</h1>
-        <p class="subtitle">Análisis de intención de compra en comercio electrónico</p>
+        <h1>PulsoCompra</h1>
+        <p class="subtitle">Análisis del comportamiento de compra</p>
       </div>
       <div class="shop-verdict">
         <span class="eyebrow">Criterio preexperimental · recall ≥ {pct(target, 0)}</span>
