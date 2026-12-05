@@ -1,0 +1,79 @@
+{
+  "source_file": "online_shoppers_intention.csv",
+  "source_sha256": "b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9",
+  "sample_indices_file": "work_sample_seed15_indices.txt",
+  "sample_indices_sha256": "011a210b72518c9cb448371684d26f663501fe275d67b6b1694540fda0a2e5bb",
+  "seed": 15,
+  "signature_columns": [
+    "Administrative",
+    "Informational",
+    "ProductRelated",
+    "Administrative_Duration",
+    "Informational_Duration",
+    "ProductRelated_Duration",
+    "SpecialDay",
+    "Month",
+    "OperatingSystems",
+    "Browser",
+    "Region",
+    "TrafficType",
+    "VisitorType",
+    "Weekend"
+  ],
+  "excluded_columns": [
+    "Revenue",
+    "PageValues",
+    "BounceRates",
+    "ExitRates"
+  ],
+  "holdout_algorithm": "StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=15); seleccionar fold que minimiza desviación de tamaño 20 % y prevalencia",
+  "selected_holdout_fold_zero_based": 4,
+  "train_rows": 7892,
+  "test_rows": 1972,
+  "train_file": "train_seed15_indices.txt",
+  "test_file": "test_seed15_indices.txt",
+  "index_hashes": {
+    "train": "6d185a4aad2147c8a1dbdbed89aac1093936766e14998c611b647d9ae4672710",
+    "test": "c5d6124ae39ff779005a3f7c8964bd12087abbc0b490d29a0449479ce42c2e40"
+  },
+  "cv_algorithm": "StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=15) dentro de entrenamiento",
+  "cv_files": [
+    {
+      "fold": 1,
+      "train_file": "cv_fold1_train_seed15_indices.txt",
+      "train_sha256": "84ab79d5ae28177351e4380e58c9afbae8c591e165fbf15b3a3d7eccb47fde78",
+      "validation_file": "cv_fold1_validation_seed15_indices.txt",
+      "validation_sha256": "24fc4c2aab6fb7c1b4d04c7c06575de2c241666fe375cc5f9f9ef8d0dda1fbe3"
+    },
+    {
+      "fold": 2,
+      "train_file": "cv_fold2_train_seed15_indices.txt",
+      "train_sha256": "d4826a78914dbdaf602bfdfa0265f914925a2e49627a6ee980493f4e927315b6",
+      "validation_file": "cv_fold2_validation_seed15_indices.txt",
+      "validation_sha256": "af0795b7e69c42331a9f80f3c65466979423685ae18a4e0f2f66738cc94f12b3"
+    },
+    {
+      "fold": 3,
+      "train_file": "cv_fold3_train_seed15_indices.txt",
+      "train_sha256": "7ff8a7d9ad2fab8bca5c40091f39c369e9de1556d836ec75aba208ad7b18b84c",
+      "validation_file": "cv_fold3_validation_seed15_indices.txt",
+      "validation_sha256": "61529eac02ac10fadbbaeb2f31283a19018ce81f24ff144ad5aa36c329703978"
+    },
+    {
+      "fold": 4,
+      "train_file": "cv_fold4_train_seed15_indices.txt",
+      "train_sha256": "926e2247f2b08d23eef50c5fbdb0f6563460f0741026e2918dfd5e9116a2521e",
+      "validation_file": "cv_fold4_validation_seed15_indices.txt",
+      "validation_sha256": "043e8d9d09b6767e811cfc99184d0c12261d47c1f8415c9f9862d9659be2a3a9"
+    },
+    {
+      "fold": 5,
+      "train_file": "cv_fold5_train_seed15_indices.txt",
+      "train_sha256": "0cff03a9238e35317d86dcd4839e17db5ec6c74af9e8c05696c8a22764953dd1",
+      "validation_file": "cv_fold5_validation_seed15_indices.txt",
+      "validation_sha256": "709b2759790b00b573cf619fe602ed388d55bf519cd59c3010dfe1793c370160"
+    }
+  ],
+  "n_components_80": 3,
+  "test_usage": "Solo tamaño/distribución y controles de separación; sin desempeño, selección, ajuste ni PCA"
+}

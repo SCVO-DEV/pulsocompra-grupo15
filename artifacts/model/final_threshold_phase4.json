@@ -1,0 +1,5 @@
+{
+  "threshold": 0.16976059737306026,
+  "criterion": "recall positivo >= 0.70",
+  "selection_source": "OOF sobre entrenamiento; desarrollo"
+}

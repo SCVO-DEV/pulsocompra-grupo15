@@ -1,0 +1,9 @@
+{
+  "grupo": 15,
+  "fuente": {
+    "nombre": "Online Shoppers Purchasing Intention Dataset",
+    "url": "https://archive.ics.uci.edu/dataset/468/online",
+    "doi": "10.24432/C5F88Q",
+    "unidad": "sesión agregada de comercio electrónico"
+  }
+}

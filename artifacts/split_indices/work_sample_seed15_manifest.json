@@ -1,0 +1,12 @@
+{
+  "source_file": "online_shoppers_intention.csv",
+  "source_sha256": "b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9",
+  "seed": 15,
+  "fraction": 0.8,
+  "stratification_variable": "Revenue",
+  "algorithm": "numpy RandomState; shuffle within sorted target classes; round(class_n*0.80); concatenate and sort",
+  "index_base": 0,
+  "indices_file": "work_sample_seed15_indices.txt",
+  "indices_sha256": "011a210b72518c9cb448371684d26f663501fe275d67b6b1694540fda0a2e5bb",
+  "rows": 9864
+}

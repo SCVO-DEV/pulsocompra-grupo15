@@ -1,0 +1,237 @@
+{
+  "seed": 15,
+  "predictores": [
+    {
+      "nombre": "Administrative",
+      "dtype_csv": "int64",
+      "descripcion": "Cantidad de páginas administrativas visitadas",
+      "unidad": "páginas",
+      "orden": 1,
+      "requerido": true,
+      "rango_observado_train": [
+        0.0,
+        26.0
+      ]
+    },
+    {
+      "nombre": "Informational",
+      "dtype_csv": "int64",
+      "descripcion": "Cantidad de páginas informativas visitadas",
+      "unidad": "páginas",
+      "orden": 2,
+      "requerido": true,
+      "rango_observado_train": [
+        0.0,
+        24.0
+      ]
+    },
+    {
+      "nombre": "ProductRelated",
+      "dtype_csv": "int64",
+      "descripcion": "Cantidad de páginas relacionadas con productos",
+      "unidad": "páginas",
+      "orden": 3,
+      "requerido": true,
+      "rango_observado_train": [
+        0.0,
+        705.0
+      ]
+    },
+    {
+      "nombre": "Administrative_Duration",
+      "dtype_csv": "float64",
+      "descripcion": "Tiempo total en páginas administrativas",
+      "unidad": "tiempo; unidad no especificada por UCI",
+      "orden": 4,
+      "requerido": true,
+      "rango_observado_train": [
+        0.0,
+        3398.75
+      ]
+    },
+    {
+      "nombre": "Informational_Duration",
+      "dtype_csv": "float64",
+      "descripcion": "Tiempo total en páginas informativas",
+      "unidad": "tiempo; unidad no especificada por UCI",
+      "orden": 5,
+      "requerido": true,
+      "rango_observado_train": [
+        0.0,
+        2549.375
+      ]
+    },
+    {
+      "nombre": "ProductRelated_Duration",
+      "dtype_csv": "float64",
+      "descripcion": "Tiempo total en páginas de productos",
+      "unidad": "tiempo; unidad no especificada por UCI",
+      "orden": 6,
+      "requerido": true,
+      "rango_observado_train": [
+        0.0,
+        63973.52223
+      ]
+    },
+    {
+      "nombre": "SpecialDay",
+      "dtype_csv": "float64",
+      "descripcion": "Cercanía de la fecha de visita a un día especial",
+      "unidad": "índice 0–1",
+      "orden": 7,
+      "requerido": true,
+      "rango_observado_train": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "nombre": "Month",
+      "dtype_csv": "object",
+      "descripcion": "Mes de la sesión",
+      "unidad": "categoría",
+      "orden": 8,
+      "requerido": true,
+      "valores_observados_train": [
+        "Aug",
+        "Dec",
+        "Feb",
+        "Jul",
+        "June",
+        "Mar",
+        "May",
+        "Nov",
+        "Oct",
+        "Sep"
+      ]
+    },
+    {
+      "nombre": "OperatingSystems",
+      "dtype_csv": "int64",
+      "descripcion": "Sistema operativo",
+      "unidad": "código",
+      "orden": 9,
+      "requerido": true,
+      "valores_observados_train": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "nombre": "Browser",
+      "dtype_csv": "int64",
+      "descripcion": "Navegador",
+      "unidad": "código",
+      "orden": 10,
+      "requerido": true,
+      "valores_observados_train": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "nombre": "Region",
+      "dtype_csv": "int64",
+      "descripcion": "Región",
+      "unidad": "código",
+      "orden": 11,
+      "requerido": true,
+      "valores_observados_train": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "nombre": "TrafficType",
+      "dtype_csv": "int64",
+      "descripcion": "Tipo/fuente de tráfico",
+      "unidad": "código",
+      "orden": 12,
+      "requerido": true,
+      "valores_observados_train": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "nombre": "VisitorType",
+      "dtype_csv": "object",
+      "descripcion": "Visitante nuevo, recurrente u otro",
+      "unidad": "categoría",
+      "orden": 13,
+      "requerido": true,
+      "valores_observados_train": [
+        "New_Visitor",
+        "Other",
+        "Returning_Visitor"
+      ]
+    },
+    {
+      "nombre": "Weekend",
+      "dtype_csv": "bool",
+      "descripcion": "La fecha de la sesión corresponde a fin de semana",
+      "unidad": "booleano",
+      "orden": 14,
+      "requerido": true,
+      "valores_observados_train": [
+        false,
+        true
+      ]
+    }
+  ],
+  "objetivo": "Revenue",
+  "excluidas_de_X": [
+    "Revenue",
+    "PageValues",
+    "BounceRates",
+    "ExitRates"
+  ],
+  "pca": false,
+  "derivados": [],
+  "sentido_umbral": "score_rf >= umbral",
+  "clase_positiva": true,
+  "umbral": 0.16976059737306026,
+  "nota": "Los rangos son descriptivos de train. Los scores carecen de validación de calibración."
+}

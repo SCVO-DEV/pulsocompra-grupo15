@@ -1,0 +1,8 @@
+{
+  "grupo": 15,
+  "serie": "oficial",
+  "minimo": 0.7,
+  "recall_numerador": 199,
+  "recall_denominador": 305,
+  "cumple": false
+}
