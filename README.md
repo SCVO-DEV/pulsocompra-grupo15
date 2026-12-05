@@ -39,4 +39,4 @@ La proyección conserva los valores oficiales necesarios para explorar y auditar
 
 ## Streamlit Community Cloud
 
-Entrada: `app/streamlit_app.py`. Seleccionar Python 3.12 en las opciones avanzadas. No hay secretos de aplicación. Dashboard público con acceso anónimo [PulsoCompra · Grupo 15](https://shopper-analytics-grupo15.streamlit.app/). [Instrucciones de despliegue](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy).
+Entrada: `app/streamlit_app.py`. Seleccionar Python 3.12 en las opciones avanzadas. No hay secretos de aplicación. Dashboard público con acceso anónimo [PulsoCompra · Grupo 15](https://pulsocompra-grupo15.streamlit.app/). [Instrucciones de despliegue](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy).
